@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Todo App UI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <h1 class="logo">My Tasks</h1>
+        <p class="subtitle">A simple, modern CSS-only todo UI</p>
+      </header>
+
+      <section class="todo-card">
+        <form class="add-form" onsubmit="return false;">
+          <label class="visually-hidden" for="new-todo">Add todo</label>
+          <input
+            id="new-todo"
+            class="input"
+            type="text"
+            placeholder="Add a new task..."
+          />
+          <button class="btn add-btn" aria-label="Add">Add</button>
+        </form>
+
+        <div class="controls">
+          <div class="stats"><span class="count">3</span> tasks</div>
+          <div class="filters">
+            <button class="chip active">All</button>
+            <button class="chip">Active</button>
+            <button class="chip">Completed</button>
+          </div>
+        </div>
+
+        <ul class="todo-list">
+          <li class="todo-item">
+            <label class="check">
+              <input type="checkbox" />
+              <span class="checkmark" aria-hidden></span>
+              <span class="todo-text">Buy groceries</span>
+            </label>
+            <button class="btn icon-btn" aria-label="Delete">✕</button>
+          </li>
+
+          <li class="todo-item completed">
+            <label class="check">
+              <input type="checkbox" checked />
+              <span class="checkmark" aria-hidden></span>
+              <span class="todo-text">Read chapter 4</span>
+            </label>
+            <button class="btn icon-btn" aria-label="Delete">✕</button>
+          </li>
+
+          <li class="todo-item">
+            <label class="check">
+              <input type="checkbox" />
+              <span class="checkmark" aria-hidden></span>
+              <span class="todo-text">Call Alex</span>
+            </label>
+            <button class="btn icon-btn" aria-label="Delete">✕</button>
+          </li>
+        </ul>
+
+        <footer class="card-footer">
+          <div class="left">Drag to reorder • Double-click to edit</div>
+          <button class="btn clear-btn">Clear completed</button>
+        </footer>
+      </section>
+
+      <div class="attribution">Designed with ❤️ — CSS only</div>
+    </main>
+  </body>
+</html>
